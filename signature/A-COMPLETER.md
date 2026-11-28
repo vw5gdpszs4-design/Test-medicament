@@ -8,11 +8,13 @@ Dans les pages HTML, tous les éléments à remplacer sont **surlignés en jaune
 3. **Bonus** : `[BONUS — ...]` (le texte long) et `[BONUS]` (le texte court, dans « Pourquoi maintenant »).
    Si c'est une vidéo : en français pour FR, « in English » / « en inglés » pour EN et ES (c'est déjà prévu dans le texte d'exemple).
 4. **Caractéristiques techniques** : `[PAPIER]`, `[FINITION]`, `[AUTRES CARACTÉRISTIQUES]` (supprime la ligne si inutile).
-5. **Photo du pack** : remplace le bloc `<div class="sig-photo-ph">…</div>` par
-   `<img src="URL_DE_LA_PHOTO" alt="Pack Édition 1" width="1080" height="1350">` (format conseillé 1080 × 1350 px).
-6. **Bouton d'achat** : remplace `#LIEN-ACHAT` (EN `#BUY-LINK`, ES `#ENLACE-COMPRA`).
-7. **Liste d'attente** : remplace `#LIEN-LISTE-ATTENTE` (EN `#WAITING-LIST-LINK`, ES `#ENLACE-LISTA-ESPERA`).
-8. **Compteur de places** : dans `<span class="sig-count-val"><b>45</b> / 45</span>`, modifie seulement le chiffre entre `<b>` et `</b>`.
+5. **Photo de fond du haut de page** : ajoute `style="background-image:url('URL_DE_LA_PHOTO')"` sur `<section class="sig-hero">`, puis supprime la ligne `<span class="sig-hero-ph">…</span>`. Choisis une photo sombre et large, au moins 1600 px.
+6. **Photo du pack** : remplace le bloc `<div class="sig-photo-ph">…</div>` par
+   `<div class="sig-photo"><img src="URL_DE_LA_PHOTO" alt="Pack Édition 1" width="1080" height="1350"></div>` (format conseillé 1080 × 1350 px).
+7. **Lien de contact** : remplace `#LIEN-CONTACT` (EN `#CONTACT-LINK`, ES `#ENLACE-CONTACTO`).
+8. **Bouton d'achat** : remplace `#LIEN-ACHAT` (EN `#BUY-LINK`, ES `#ENLACE-COMPRA`).
+9. **Liste d'attente** : remplace `#LIEN-LISTE-ATTENTE` (EN `#WAITING-LIST-LINK`, ES `#ENLACE-LISTA-ESPERA`).
+10. **Compteur de places** : dans `<strong>45 <small>/ 45</small></strong>`, modifie seulement le premier 45.
 
 ## Collage dans Odoo
 - Copie tout ce qui est entre `DÉBUT DU BLOC À COLLER DANS ODOO` et `FIN DU BLOC…`, puis colle-le dans un bloc « HTML / Code intégré ».
