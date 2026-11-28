@@ -4,158 +4,200 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Édition 1 · Le Cercle Signature — Jordan Victoria</title>
-<style>html,body{margin:0;padding:0;background:#0b0a08}</style>
+<style>html,body{margin:0;padding:0;background:#000}</style>
 </head>
 <body>
 
 <!-- ============ DÉBUT DU BLOC À COLLER DANS ODOO ============ -->
 <div class="sig-page" lang="fr">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap');
-.sig-page{--sig-black:#0b0a08;--sig-panel:#14120e;--sig-gold:#c9a24a;--sig-gold-l:#e6cf96;--sig-text:#efe6d2;--sig-muted:#b5a98f;
-  background:var(--sig-black);color:var(--sig-text);font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.55;
-  padding:0 16px;margin:0 auto;max-width:100%;box-sizing:border-box;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+.sig-page{--sig-bg:#000;--sig-panel:#0c0b09;--sig-line:rgba(212,175,90,.22);--sig-gold:#d4af5a;--sig-gold-l:#f0d99a;--sig-text:#f0ece6;--sig-muted:#b9b1a3;
+  background:var(--sig-bg);color:var(--sig-text);font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.6;margin:0;max-width:100%;overflow:hidden;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
 .sig-page *,.sig-page *::before,.sig-page *::after{box-sizing:border-box}
-.sig-page .sig-wrap{max-width:760px;margin:0 auto}
-.sig-page .sig-sec{padding:56px 0;text-align:center}
-.sig-page h1,.sig-page h2,.sig-page h3,.sig-page p,.sig-page ul,.sig-page li{margin:0;padding:0;color:inherit;background:none;border:0}
-.sig-page .sig-eyebrow{font-family:'Cinzel',serif;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--sig-gold)}
-.sig-page .sig-h1{font-family:'Cinzel',serif;font-weight:700;font-size:38px;line-height:1.15;color:var(--sig-gold-l);margin:18px 0 16px;letter-spacing:.02em}
-.sig-page .sig-h2{font-family:'Cinzel',serif;font-weight:600;font-size:25px;line-height:1.25;color:var(--sig-gold-l);margin:0 0 28px;letter-spacing:.04em}
-.sig-page .sig-h3{font-family:'Cinzel',serif;font-weight:600;font-size:17px;line-height:1.3;color:var(--sig-gold-l);margin:0 0 8px;letter-spacing:.04em}
-.sig-page .sig-lead{font-size:21px;max-width:520px;margin:0 auto}
-.sig-page .sig-lead strong{color:var(--sig-gold-l);font-weight:600}
-.sig-page .sig-muted{color:var(--sig-muted)}
-.sig-page .sig-ph{background:#ffe14d;color:#111;font-family:Arial,sans-serif;font-size:.78em;font-weight:700;padding:1px 6px;border-radius:3px;white-space:normal}
-/* Ornement baroque */
-.sig-page .sig-orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--sig-gold);font-size:14px;margin:0 auto;max-width:260px}
-.sig-page .sig-orn::before,.sig-page .sig-orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--sig-gold))}
-.sig-page .sig-orn::after{background:linear-gradient(90deg,var(--sig-gold),transparent)}
-/* Cadre double */
-.sig-page .sig-frame{border:1px solid var(--sig-gold);outline:1px solid rgba(201,162,74,.35);outline-offset:5px;padding:40px 22px;margin:6px}
-.sig-page .sig-badge{display:inline-block;margin-top:26px;font-family:'Cinzel',serif;font-size:14px;letter-spacing:.14em;color:var(--sig-gold);border-top:1px solid var(--sig-gold);border-bottom:1px solid var(--sig-gold);padding:8px 14px}
-/* Visuel */
-.sig-page .sig-visual{margin:0 auto;max-width:520px}
-.sig-page .sig-visual img{display:block;width:100%;height:auto;border:1px solid var(--sig-gold)}
-.sig-page .sig-photo-ph{aspect-ratio:4/5;width:100%;border:3px dashed #ffe14d;background:#1a1712;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center}
-.sig-page .sig-photo-ph p{font-family:Arial,sans-serif;font-weight:700;color:#ffe14d;font-size:16px;letter-spacing:.04em}
-.sig-page .sig-photo-ph small{font-family:Arial,sans-serif;color:#d9cfa8;font-size:13px}
-/* Listes */
-.sig-page .sig-list{list-style:none;text-align:left;max-width:520px;margin:0 auto}
-.sig-page .sig-list li{position:relative;padding:12px 0 12px 30px;border-bottom:1px solid rgba(201,162,74,.18)}
-.sig-page .sig-list strong{color:var(--sig-gold-l);font-weight:600}
+.sig-page h1,.sig-page h2,.sig-page h3,.sig-page p,.sig-page ul,.sig-page li,.sig-page figure{margin:0;padding:0;color:inherit;background:none;border:0}
+.sig-page .sig-in{max-width:1160px;margin:0 auto;padding:0 16px}
+.sig-page .sig-sec{padding:72px 0}
+.sig-page .sig-ey{font-family:'Cinzel',serif;font-weight:500;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--sig-gold);margin:0 0 14px}
+.sig-page .sig-h1{font-family:'Cinzel',serif;font-weight:900;font-size:46px;line-height:1.02;letter-spacing:-.01em;text-transform:uppercase;color:var(--sig-text);text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.sig-page .sig-h2{font-family:'Cinzel',serif;font-weight:900;font-size:34px;line-height:1.05;letter-spacing:-.01em;text-transform:uppercase;color:var(--sig-text);margin:0 0 22px}
+.sig-page .sig-h3{font-family:'Cinzel',serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--sig-text);margin:0 0 6px}
+.sig-page .sig-p{color:var(--sig-muted);font-size:19px;max-width:560px}
+.sig-page .sig-p strong,.sig-page .sig-list strong{color:var(--sig-text);font-weight:700}
+.sig-page .sig-ph{background:#ffe14d;color:#111;font-family:Arial,sans-serif;font-size:.74em;font-weight:700;padding:1px 6px;border-radius:3px;letter-spacing:0;text-transform:none}
+.sig-page .sig-gold{color:var(--sig-gold)}
+/* Boutons pilule */
+.sig-page a.sig-btn,.sig-page a.sig-btn:visited{display:inline-block;background:var(--sig-gold);color:#0b0a08 !important;text-decoration:none !important;font-family:'Cinzel',serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:16px 28px;border-radius:999px;border:1px solid var(--sig-gold);text-align:center;transition:filter .2s}
+.sig-page a.sig-btn:hover{filter:brightness(1.1)}
+.sig-page a.sig-btn-o,.sig-page a.sig-btn-o:visited{background:rgba(0,0,0,.35);color:var(--sig-text) !important;border:1px solid rgba(240,236,230,.35)}
+.sig-page a.sig-btn-full{display:block;width:100%}
+/* Hero plein écran */
+.sig-page .sig-hero{position:relative;min-height:640px;display:flex;flex-direction:column;justify-content:flex-end;padding:90px 0 36px;text-align:center;
+  background-color:#1b140a;background-image:radial-gradient(ellipse at 50% 30%,rgba(212,175,90,.28),transparent 60%),linear-gradient(180deg,#2a1f0f 0%,#0d0a05 70%,#000 100%);background-size:cover;background-position:center}
+.sig-page .sig-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 55%,#000 100%);pointer-events:none}
+.sig-page .sig-hero > *{position:relative;z-index:1}
+.sig-page .sig-hero-ph{position:absolute;top:18px;left:50%;transform:translateX(-50%);z-index:2;border:2px dashed #ffe14d;color:#ffe14d;font-family:Arial,sans-serif;font-weight:700;font-size:11px;padding:6px 10px;white-space:nowrap}
+.sig-page .sig-by{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:var(--sig-gold-l);margin-top:10px}
+.sig-page .sig-glass{margin:34px auto 0;max-width:620px;background:rgba(8,7,5,.72);border:1px solid var(--sig-line);border-radius:18px;padding:24px 20px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.sig-page .sig-glass p.sig-lead{font-size:20px;line-height:1.45;color:var(--sig-text)}
+.sig-page .sig-glass p.sig-lead strong{color:var(--sig-gold-l)}
+.sig-page .sig-tag{font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--sig-gold);margin:14px 0 20px !important}
+.sig-page .sig-btns{display:flex;flex-direction:column;gap:10px}
+/* Deux colonnes texte / image */
+.sig-page .sig-split{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+.sig-page .sig-photo{border-radius:14px;overflow:hidden;border:1px solid var(--sig-line)}
+.sig-page .sig-photo img{display:block;width:100%;height:auto}
+.sig-page .sig-photo-ph{aspect-ratio:4/5;width:100%;border:3px dashed #ffe14d;border-radius:14px;background:#14110b;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center}
+.sig-page .sig-photo-ph b{font-family:Arial,sans-serif;color:#ffe14d;font-size:15px}
+.sig-page .sig-photo-ph small{font-family:Arial,sans-serif;color:#d9cfa8;font-size:12px}
+/* Liste losanges */
+.sig-page .sig-list{list-style:none;max-width:600px}
+.sig-page .sig-list li{position:relative;padding:13px 0 13px 28px;border-bottom:1px solid var(--sig-line);color:var(--sig-muted);font-size:19px;line-height:1.45}
 .sig-page .sig-list li:last-child{border-bottom:0}
-.sig-page .sig-list li::before{content:"\2726";position:absolute;left:4px;top:13px;color:var(--sig-gold);font-size:14px}
-/* Étapes */
-.sig-page .sig-steps{display:flex;flex-direction:column;align-items:center;gap:0}
-.sig-page .sig-step{width:100%;max-width:300px;padding:6px 0}
-.sig-page .sig-ico{width:84px;height:84px;margin:0 auto 14px;border:1px solid var(--sig-gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--sig-gold);position:relative;background:radial-gradient(circle,#1d1912 0%,var(--sig-black) 70%)}
-.sig-page .sig-ico svg{width:42px;height:42px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.sig-page .sig-num{position:absolute;top:-6px;right:-6px;width:26px;height:26px;border-radius:50%;background:var(--sig-gold);color:var(--sig-black);font-family:'Cinzel',serif;font-weight:700;font-size:13px;line-height:26px;text-align:center}
-.sig-page .sig-step p{font-size:19px;line-height:1.35}
-.sig-page .sig-step p strong{color:var(--sig-gold-l);font-weight:600}
-.sig-page .sig-arrow{width:1px;height:34px;background:var(--sig-gold);position:relative;margin:12px 0 18px}
-.sig-page .sig-arrow::after{content:"";position:absolute;left:-5px;bottom:-2px;width:9px;height:9px;border-right:1px solid var(--sig-gold);border-bottom:1px solid var(--sig-gold);transform:rotate(45deg)}
-.sig-page .sig-key{margin:36px auto 0;max-width:520px;font-family:'Cinzel',serif;font-size:17px;line-height:1.45;color:var(--sig-gold-l);letter-spacing:.03em}
-/* Cartes "pourquoi maintenant" */
-.sig-page .sig-cards{display:grid;grid-template-columns:1fr;gap:16px}
-.sig-page .sig-card{background:var(--sig-panel);border:1px solid rgba(201,162,74,.35);padding:24px 20px}
-.sig-page .sig-card p{font-size:18px}
-.sig-page .sig-note{margin-top:22px;font-size:17px;font-style:italic}
-/* FAQ sans JavaScript */
-.sig-page .sig-faq{text-align:left;max-width:620px;margin:0 auto}
-.sig-page .sig-faq details{border-bottom:1px solid rgba(201,162,74,.25)}
-.sig-page .sig-faq summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;position:relative;font-family:'Cinzel',serif;font-size:16px;line-height:1.4;color:var(--sig-gold-l);letter-spacing:.02em}
+.sig-page .sig-list li::before{content:"\25C6";position:absolute;left:2px;top:15px;color:var(--sig-gold);font-size:11px}
+/* Cartes */
+.sig-page .sig-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.sig-page .sig-card{background:var(--sig-panel);border:1px solid var(--sig-line);border-radius:16px;padding:28px 22px;text-align:center}
+.sig-page .sig-card p{color:var(--sig-muted);font-size:18px;line-height:1.45}
+.sig-page .sig-card p strong{color:var(--sig-text)}
+.sig-page .sig-ico{width:74px;height:74px;margin:0 auto 16px;border-radius:50%;border:1px solid var(--sig-line);display:flex;align-items:center;justify-content:center;color:var(--sig-gold);position:relative;background:radial-gradient(circle,rgba(212,175,90,.12),transparent 70%)}
+.sig-page .sig-ico svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sig-page .sig-step-n{position:absolute;top:-4px;right:-4px;width:24px;height:24px;border-radius:50%;background:var(--sig-gold);color:#000;font-family:'Cinzel',serif;font-weight:900;font-size:12px;line-height:24px;text-align:center}
+.sig-page .sig-center{text-align:center}
+.sig-page .sig-center .sig-p{margin:0 auto}
+/* Bandeau citation */
+.sig-page .sig-quote{border-top:1px solid var(--sig-gold);border-bottom:1px solid var(--sig-gold);padding:72px 0;text-align:center;background:radial-gradient(ellipse at center,rgba(212,175,90,.12),transparent 70%)}
+.sig-page .sig-quote .sig-h2{font-size:38px;margin:0 auto 18px;max-width:900px}
+.sig-page .sig-quote .sig-p{margin:0 auto;font-size:21px;color:var(--sig-gold-l);font-style:italic}
+/* Encadré exclusif */
+.sig-page .sig-only{display:flex;align-items:center;gap:14px;text-align:left;border:1px solid var(--sig-gold);border-radius:12px;padding:12px 16px;margin:26px auto 0;max-width:460px}
+.sig-page .sig-only svg{flex:none;width:30px;height:30px;fill:none;stroke:var(--sig-gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.sig-page .sig-only b{display:block;font-family:'Cinzel',serif;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--sig-gold)}
+.sig-page .sig-only span.sig-only-t{display:block;font-size:16px;color:var(--sig-muted);line-height:1.35}
+/* FAQ */
+.sig-page .sig-faq{max-width:760px;margin:0 auto}
+.sig-page .sig-faq details{border-top:1px solid var(--sig-line)}
+.sig-page .sig-faq details:last-child{border-bottom:1px solid var(--sig-line)}
+.sig-page .sig-faq summary{list-style:none;cursor:pointer;padding:22px 40px 22px 2px;position:relative;font-family:'Cinzel',serif;font-weight:700;font-size:15px;line-height:1.4;color:var(--sig-text)}
 .sig-page .sig-faq summary::-webkit-details-marker{display:none}
-.sig-page .sig-faq summary::after{content:"+";position:absolute;right:4px;top:13px;font-size:24px;color:var(--sig-gold);font-family:'Cormorant Garamond',serif}
-.sig-page .sig-faq details[open] summary::after{content:"\2013"}
-.sig-page .sig-faq details p{padding:0 0 18px;font-size:18px}
-/* Bloc final */
-.sig-page .sig-buy{background:var(--sig-panel)}
-.sig-page .sig-price{font-family:'Cinzel',serif;font-size:52px;font-weight:700;color:var(--sig-gold-l);line-height:1;margin:14px 0 6px}
-.sig-page .sig-price small{font-size:18px;font-weight:400;color:var(--sig-muted);letter-spacing:.06em}
-.sig-page .sig-price-2{font-size:18px}
-.sig-page .sig-limit{font-size:16px;margin-top:4px}
-.sig-page .sig-count{margin:26px auto;display:inline-block;border:1px solid var(--sig-gold);padding:12px 22px}
-.sig-page .sig-count-lbl{display:block;font-family:'Cinzel',serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sig-gold)}
-.sig-page .sig-count-val{display:block;font-family:'Cinzel',serif;font-size:30px;color:var(--sig-gold-l);margin-top:4px}
-.sig-page .sig-count-val b{font-weight:700}
-.sig-page a.sig-btn,.sig-page a.sig-btn:visited{display:block;max-width:360px;margin:0 auto;background:linear-gradient(180deg,#e0bf6c,#b88f36);color:#0b0a08 !important;text-decoration:none !important;font-family:'Cinzel',serif;font-weight:700;font-size:17px;letter-spacing:.12em;text-transform:uppercase;padding:18px 20px;border:0;border-radius:2px;box-shadow:0 0 0 1px #0b0a08,0 0 0 2px var(--sig-gold)}
-.sig-page a.sig-btn:hover{filter:brightness(1.08)}
-.sig-page a.sig-link,.sig-page a.sig-link:visited{display:inline-block;margin-top:22px;color:var(--sig-gold-l) !important;text-decoration:underline;text-underline-offset:4px;font-size:18px}
-.sig-page .sig-fine{margin-top:26px;font-size:15px;line-height:1.5}
+.sig-page .sig-faq summary::after{content:"+";position:absolute;right:6px;top:15px;font-family:Arial,sans-serif;font-weight:300;font-size:28px;color:var(--sig-gold);transition:transform .2s}
+.sig-page .sig-faq details[open] summary::after{transform:rotate(45deg)}
+.sig-page .sig-faq details p{padding:0 2px 22px;color:var(--sig-muted);font-size:18.5px}
+/* Bloc d'achat */
+.sig-page .sig-buy{max-width:560px;margin:0 auto;background:var(--sig-panel);border:1px solid var(--sig-line);border-radius:20px;padding:34px 22px;text-align:center;box-shadow:0 0 80px rgba(212,175,90,.10)}
+.sig-page .sig-buy .sig-h2{font-size:28px;margin-bottom:10px}
+.sig-page .sig-price{font-family:'Cinzel',serif;font-weight:900;font-size:46px;line-height:1;color:var(--sig-gold);margin:6px 0 8px}
+.sig-page .sig-price small{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:19px;color:var(--sig-muted)}
+.sig-page .sig-buy .sig-meta{color:var(--sig-muted);font-size:17px}
+.sig-page .sig-count{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--sig-line);border-bottom:1px solid var(--sig-line);padding:14px 2px;margin:24px 0}
+.sig-page .sig-count span{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--sig-gold)}
+.sig-page .sig-count strong{font-family:'Cinzel',serif;font-weight:900;font-size:26px;color:var(--sig-text)}
+.sig-page .sig-count strong small{font-size:15px;color:var(--sig-muted);font-weight:500}
+.sig-page a.sig-link,.sig-page a.sig-link:visited{display:inline-block;margin-top:18px;color:var(--sig-text) !important;text-decoration:underline;text-underline-offset:4px;font-size:18px}
+.sig-page .sig-trust{list-style:none;text-align:left;margin-top:24px;border-top:1px solid var(--sig-line);padding-top:16px}
+.sig-page .sig-trust li{position:relative;padding:5px 0 5px 24px;color:var(--sig-muted);font-size:16px;line-height:1.45}
+.sig-page .sig-trust li::before{content:"\25C6";position:absolute;left:2px;top:7px;color:var(--sig-gold);font-size:10px}
+.sig-page .sig-trust a{color:var(--sig-text) !important;text-decoration:underline}
 /* Caractéristiques */
-.sig-page .sig-specs{text-align:left;max-width:620px;margin:0 auto}
-.sig-page .sig-specs > p{margin-bottom:22px}
-.sig-page .sig-specs-title{font-family:'Cinzel',serif;font-weight:700;text-decoration:underline;text-underline-offset:5px;font-size:17px;letter-spacing:.06em;color:var(--sig-gold-l);margin:0 0 10px}
-.sig-page .sig-specs ul{list-style:disc;padding-left:22px}
-.sig-page .sig-specs li{padding:4px 0;font-size:18px}
-.sig-page .sig-specs li::marker{color:var(--sig-gold)}
-.sig-page .sig-specs li b{color:var(--sig-gold-l);font-weight:600}
-.sig-page .sig-sign{padding:30px 0 50px;text-align:center;font-family:'Cinzel',serif;font-size:13px;letter-spacing:.2em;color:var(--sig-gold)}
+.sig-page .sig-specs{max-width:760px;margin:0 auto}
+.sig-page .sig-specs > p{color:var(--sig-muted);margin-bottom:24px}
+.sig-page .sig-specs-title{font-family:'Cinzel',serif;font-weight:900;font-size:16px;letter-spacing:.08em;color:var(--sig-text);margin:0 0 12px !important}
+.sig-page .sig-specs-title u{text-decoration:underline;text-decoration-color:var(--sig-gold);text-underline-offset:6px;text-decoration-thickness:2px}
+.sig-page .sig-specs ul{list-style:none}
+.sig-page .sig-specs li{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--sig-line);font-size:17.5px;line-height:1.4;color:var(--sig-text)}
+.sig-page .sig-specs li b{font-family:'Cinzel',serif;font-weight:700;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--sig-gold);padding-top:4px}
+.sig-page .sig-specs li span{text-align:right;flex:1 1 200px}
+.sig-page .sig-sign{padding:48px 0 56px;text-align:center;font-family:'Cinzel',serif;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--sig-gold)}
 /* Tablette / ordinateur */
-@media (min-width:768px){
+@media (min-width:760px){
   .sig-page{font-size:20px}
-  .sig-page .sig-sec{padding:80px 0}
-  .sig-page .sig-h1{font-size:54px}
-  .sig-page .sig-h2{font-size:30px}
-  .sig-page .sig-frame{padding:60px 40px}
-  .sig-page .sig-steps{flex-direction:row;align-items:flex-start;justify-content:center}
-  .sig-page .sig-step{max-width:200px}
-  .sig-page .sig-arrow{width:44px;height:1px;margin:42px 6px 0;flex:none}
-  .sig-page .sig-arrow::after{left:auto;right:-1px;bottom:-4px;border-right:1px solid var(--sig-gold);border-bottom:0;border-top:1px solid var(--sig-gold);transform:rotate(45deg)}
-  .sig-page .sig-cards{grid-template-columns:repeat(3,1fr)}
+  .sig-page .sig-in{padding:0 32px}
+  .sig-page .sig-sec{padding:110px 0}
+  .sig-page .sig-hero{min-height:760px;padding-bottom:56px}
+  .sig-page .sig-h1{font-size:96px}
+  .sig-page .sig-h2{font-size:52px}
+  .sig-page .sig-quote{padding:110px 0}
+  .sig-page .sig-quote .sig-h2{font-size:64px}
+  .sig-page .sig-glass{padding:26px 30px}
+  .sig-page .sig-btns{flex-direction:row;justify-content:center}
+  .sig-page .sig-btns a.sig-btn{white-space:nowrap}
+  .sig-page .sig-split{grid-template-columns:1fr 1fr;gap:64px}
+  .sig-page .sig-split.sig-rev > :first-child{order:2}
+  .sig-page .sig-grid{grid-template-columns:repeat(3,1fr)}
+  .sig-page .sig-buy{padding:44px 40px}
+  .sig-page .sig-price{font-size:58px}
 }
 </style>
-<div class="sig-wrap">
 
-  <!-- 1. Accroche -->
-  <section class="sig-sec">
-    <div class="sig-frame">
-      <p class="sig-eyebrow">Jordan Victoria · Édition 1</p>
-      <p class="sig-eyebrow" style="margin-top:10px;font-size:12px"><span class="sig-ph">[NOM DU JEU / DE L'ÉDITION]</span></p>
+  <!-- 1. ACCROCHE (hero plein écran)
+       Photo de fond : ajoute style="background-image:url('URL_DE_LA_PHOTO')" sur la balise <section class="sig-hero">
+       puis supprime la ligne <span class="sig-hero-ph">. -->
+  <section class="sig-hero">
+    <span class="sig-hero-ph">PHOTO D'AMBIANCE EN FOND — À REMPLACER</span>
+    <div class="sig-in">
+      <p class="sig-ey"><span class="sig-ph">[NOM DU JEU / DE L'ÉDITION]</span></p>
       <h1 class="sig-h1">Un numéro.<br>Une place.</h1>
-      <p class="sig-lead">Seulement <strong>45 places</strong> dans le Cercle Signature. Acheter l'édition 1, c'est <strong>réserver ta place pour les suivantes</strong>.</p>
-      <span class="sig-badge">45 packs numérotés · N° XX/50</span>
+      <p class="sig-by">par Jordan Victoria</p>
+      <div class="sig-glass">
+        <p class="sig-lead">Seulement <strong>45 places</strong> dans le Cercle Signature. Acheter l'édition 1, c'est <strong>réserver ta place pour les suivantes</strong>.</p>
+        <p class="sig-tag">◆ Édition 1 · 45 packs numérotés · vente exclusive</p>
+        <div class="sig-btns">
+          <a class="sig-btn" href="#sig-buy">Je réserve ma place · 50 €</a>
+          <a class="sig-btn sig-btn-o" href="#sig-how">Comment ça marche ↓</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- 2. Visuel principal : remplacer le bloc .sig-photo-ph par
-       <img src="URL_DE_LA_PHOTO" alt="Pack Édition 1" width="1080" height="1350"> -->
-  <section class="sig-visual">
-    <div class="sig-photo-ph"><p>PHOTO DU PACK — À REMPLACER</p><small>Format conseillé : 1080 × 1350 px (portrait)</small></div>
-  </section>
-
-  <!-- 3. Contenu du pack -->
+  <!-- 2 + 3. VISUEL PRINCIPAL + CONTENU DU PACK
+       Photo : remplace <div class="sig-photo-ph">…</div> par
+       <div class="sig-photo"><img src="URL_DE_LA_PHOTO" alt="Pack Édition 1" width="1080" height="1350"></div> -->
   <section class="sig-sec">
-    <div class="sig-orn" aria-hidden="true">&#10022;</div>
-    <h2 class="sig-h2" style="margin-top:20px">Dans ton pack</h2>
-      <ul class="sig-list">
+    <div class="sig-in sig-split">
+      <div class="sig-photo-ph"><b>PHOTO DU PACK — À REMPLACER</b><small>Format conseillé : 1080 × 1350 px (portrait)</small></div>
+      <div>
+        <p class="sig-ey">Le pack</p>
+        <h2 class="sig-h2">Dans ton pack</h2>
+        <ul class="sig-list">
         <li>2 jeux <span class="sig-ph">[NOM DU JEU / DE L'ÉDITION]</span> standards</li>
         <li>1 jeu <strong>gilded</strong>, aux tranches dorées</li>
         <li>Une cartouche spéciale numérotée : « Édition 1 · N° XX/50 »</li>
         <li>Ton bonus d'acheteur : <span class="sig-ph">[BONUS — ex. : routine vidéo exclusive (en français) / carte certificat]</span></li>
-      </ul>
-  </section>
-
-  <!-- 4. Comment ça marche -->
-  <section class="sig-sec" style="padding-top:0">
-    <div class="sig-orn" aria-hidden="true">&#10022;</div>
-    <h2 class="sig-h2" style="margin-top:20px">Comment ça marche</h2>
-    <div class="sig-steps">
-      <div class="sig-step"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="19" height="28" rx="2.5" transform="rotate(-10 18.5 23)"/><rect x="20" y="11" width="19" height="28" rx="2.5" transform="rotate(8 29.5 25)"/><path d="M29.5 21l1.8 3.6-1.8 3.6-1.8-3.6z"/></svg><span class="sig-num">1</span></div><p><strong>J'achète</strong><br>l'édition 1</p></div>
-      <div class="sig-arrow" aria-hidden="true"></div>
-      <div class="sig-step"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 14h28v6a4 4 0 0 0 0 8v6H10v-6a4 4 0 0 0 0-8z"/><path d="M18 30V18l7 12V18M30 22h3"/><circle cx="31.5" cy="18.5" r="1.6"/></svg><span class="sig-num">2</span></div><p><strong>Je reçois</strong><br>mon numéro</p></div>
-      <div class="sig-arrow" aria-hidden="true"></div>
-      <div class="sig-step"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 8h22M13 40h22"/><path d="M16 8v4q0 6 8 12q8 6 8 12v4M32 8v4q0 6-8 12q-8 6-8 12v4"/><path d="M20 36q4-4 8 0"/></svg><span class="sig-num">3</span></div><p><strong>J'ai 3 jours de priorité</strong><br>à chaque nouvelle édition</p></div>
+        </ul>
+      </div>
     </div>
-    <p class="sig-key">Un numéro. Une place.<br>Acheter l'édition 1, c'est réserver ta place pour les suivantes.</p>
   </section>
 
-  <!-- 5. Règles du Cercle -->
-  <section class="sig-sec" style="padding-top:0">
-    <div class="sig-orn" aria-hidden="true">&#10022;</div>
-    <h2 class="sig-h2" style="margin-top:20px">Les règles du Cercle</h2>
+  <!-- 4. COMMENT ÇA MARCHE -->
+  <section class="sig-sec sig-center" id="sig-how" style="padding-top:0">
+    <div class="sig-in">
+      <p class="sig-ey">En 3 étapes</p>
+      <h2 class="sig-h2">Comment ça marche</h2>
+      <div class="sig-grid">
+      <div class="sig-card"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="19" height="28" rx="2.5" transform="rotate(-10 18.5 23)"/><rect x="20" y="11" width="19" height="28" rx="2.5" transform="rotate(8 29.5 25)"/><path d="M29.5 21l1.8 3.6-1.8 3.6-1.8-3.6z"/></svg><span class="sig-step-n">1</span></div><p><strong>J'achète</strong><br>l'édition 1</p></div>
+      <div class="sig-card"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 14h28v6a4 4 0 0 0 0 8v6H10v-6a4 4 0 0 0 0-8z"/><path d="M18 30V18l7 12V18M30 22h3"/><circle cx="31.5" cy="18.5" r="1.6"/></svg><span class="sig-step-n">2</span></div><p><strong>Je reçois</strong><br>mon numéro</p></div>
+      <div class="sig-card"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 8h22M13 40h22"/><path d="M16 8v4q0 6 8 12q8 6 8 12v4M32 8v4q0 6-8 12q-8 6-8 12v4"/><path d="M20 36q4-4 8 0"/></svg><span class="sig-step-n">3</span></div><p><strong>J'ai 3 jours de priorité</strong><br>à chaque nouvelle édition</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESSAGE CENTRAL -->
+  <section class="sig-quote">
+    <div class="sig-in">
+      <p class="sig-ey">Le Cercle Signature</p>
+      <h2 class="sig-h2">« Un numéro. Une place. »</h2>
+      <p class="sig-p">Acheter l'édition 1, c'est réserver ta place pour les suivantes.</p>
+    </div>
+  </section>
+
+  <!-- 5. RÈGLES DU CERCLE -->
+  <section class="sig-sec">
+    <div class="sig-in sig-split" style="align-items:start">
+      <div>
+        <p class="sig-ey">Simple et clair</p>
+        <h2 class="sig-h2">Les règles du Cercle</h2>
+        <p class="sig-p">Ta place est gardée tant que tu commandes chaque édition pendant tes 3 jours de priorité.</p>
+      </div>
       <ul class="sig-list">
         <li>Ton pack porte un numéro unique. <strong>Ce numéro devient le tien.</strong></li>
         <li>À chaque nouvelle édition, tu as <strong>3 jours de priorité</strong> pour réserver ton numéro, avant tout le monde.</li>
@@ -164,25 +206,28 @@
         <li>Ton numéro est personnel : il ne se revend pas et ne se cède pas.</li>
         <li>Pas de place cette fois ? La liste d'attente est ouverte.</li>
       </ul>
-    <p class="sig-note sig-muted">Ta place est gardée tant que tu commandes chaque édition pendant tes 3 jours de priorité.</p>
-  </section>
-
-  <!-- 6. Pourquoi maintenant -->
-  <section class="sig-sec" style="padding-top:0">
-    <div class="sig-orn" aria-hidden="true">&#10022;</div>
-    <h2 class="sig-h2" style="margin-top:20px">Pourquoi maintenant</h2>
-    <div class="sig-cards">
-      <div class="sig-card"><h3 class="sig-h3">Les plus petits numéros</h3><p>Les numéros sont attribués dans l'ordre des commandes. Les premiers ont les plus petits.</p></div>
-      <div class="sig-card"><h3 class="sig-h3">Uniquement ici</h3><p>En vente exclusive sur jordanvictoria.fr, jusqu'au <span class="sig-ph">[DATE DE FIN]</span>.</p></div>
-      <div class="sig-card"><h3 class="sig-h3">Un bonus réservé</h3><p><span class="sig-ph">[BONUS]</span>, uniquement pour les acheteurs du pack.</p></div>
     </div>
   </section>
 
-  <!-- 7. FAQ (fonctionne sans JavaScript) -->
+  <!-- 6. POURQUOI MAINTENANT -->
+  <section class="sig-sec sig-center" style="padding-top:0">
+    <div class="sig-in">
+      <p class="sig-ey">Ne tarde pas</p>
+      <h2 class="sig-h2">Pourquoi maintenant</h2>
+      <div class="sig-grid">
+      <div class="sig-card"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M21 19l4-3v17M20 33h9"/></svg></div><h3 class="sig-h3">Les plus petits numéros</h3><p>Les numéros sont attribués dans l'ordre des commandes. Les premiers ont les plus petits.</p></div>
+      <div class="sig-card"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 22L24 10l15 12"/><path d="M13 19v19h22V19"/><path d="M21 38v-9h6v9"/></svg></div><h3 class="sig-h3">Uniquement ici</h3><p>En vente exclusive sur jordanvictoria.fr, jusqu'au <span class="sig-ph">[DATE DE FIN]</span>.</p></div>
+      <div class="sig-card"><div class="sig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="19" width="30" height="8"/><path d="M12 27v12h24V27M24 19v20"/><path d="M24 19c-3-6-11-7-11-2s8 2 11 2c3 0 11 3 11-2s-8-4-11 2z"/></svg></div><h3 class="sig-h3">Un bonus réservé</h3><p><span class="sig-ph">[BONUS]</span>, uniquement pour les acheteurs du pack.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ (sans JavaScript) -->
   <section class="sig-sec" style="padding-top:0">
-    <div class="sig-orn" aria-hidden="true">&#10022;</div>
-    <h2 class="sig-h2" style="margin-top:20px">Questions fréquentes</h2>
-    <div class="sig-faq">
+    <div class="sig-in">
+      <div class="sig-faq">
+        <p class="sig-ey">Avant de commander</p>
+        <h2 class="sig-h2">Questions fréquentes</h2>
       <details><summary>Puis-je choisir mon numéro ?</summary><p>Tu peux en demander un dans le champ facultatif « Numéro souhaité ». S'il est libre, il est à toi. Sinon, tu reçois le numéro libre le plus proche. Ce n'est pas une garantie.</p></details>
       <details><summary>Que se passe-t-il si deux personnes veulent le même numéro ?</summary><p>Il va à la première personne qui le demande. L'autre reçoit le numéro libre le plus proche.</p></details>
       <details><summary>Suis-je obligé d'acheter chaque édition ?</summary><p>Non. Tu peux sauter une édition. Tu perds seulement ta place, qui passe au premier de la liste d'attente.</p></details>
@@ -190,51 +235,58 @@
       <details><summary>Comment serai-je prévenu de la prochaine édition ?</summary><p>Par e-mail, à l'adresse utilisée pour ta commande, à l'ouverture de tes 3 jours de priorité. Pense à vérifier tes courriers indésirables.</p></details>
       <details><summary>Que se passe-t-il si j'achète 2 packs ?</summary><p>Tu reçois 2 numéros qui se suivent, par exemple 12 et 13. Chaque numéro est une place : pour garder les deux, tu commandes 2 packs pendant tes 3 jours de priorité. C'est le maximum : 2 packs par client.</p></details>
       <details><summary>Et si toutes les places sont prises ?</summary><p>Inscris-toi sur la liste d'attente. Quand un membre ne commande pas pendant ses 3 jours de priorité, sa place revient au premier de la liste.</p></details>
-    </div>
-  </section>
-</div>
-
-  <!-- 8. Bloc final -->
-  <section class="sig-sec sig-buy">
-    <div class="sig-wrap">
-      <p class="sig-eyebrow">Édition 1 · Le Cercle Signature</p>
-      <p class="sig-price">50 € <small>le pack</small></p>
-      <p class="sig-price-2 sig-muted">100 € les 2 packs</p>
-      <p class="sig-limit sig-muted">Maximum 2 packs par client</p>
-      <!-- COMPTEUR : mettre à jour le premier nombre à la main -->
-      <div class="sig-count"><span class="sig-count-lbl">Places restantes</span><span class="sig-count-val"><b>45</b> / 45</span></div>
-      <!-- BOUTON : remplacer #LIEN-ACHAT par le lien de la fiche produit / d'ajout au panier -->
-      <a class="sig-btn" href="#LIEN-ACHAT">Je réserve ma place</a>
-      <!-- LISTE D'ATTENTE : remplacer #LIEN-LISTE-ATTENTE par le lien du formulaire -->
-      <a class="sig-link" href="#LIEN-LISTE-ATTENTE">Plus de place ? Rejoins la liste d'attente →</a>
-      <p class="sig-fine sig-muted">En vente du <span class="sig-ph">[DATE DE DÉBUT]</span> au <span class="sig-ph">[DATE DE FIN]</span>, uniquement sur jordanvictoria.fr.<br>Droit de rétractation légal de 14 jours : voir nos conditions générales de vente.</p>
+      </div>
     </div>
   </section>
 
-<div class="sig-wrap">
-  <!-- 9. Caractéristiques -->
-  <section class="sig-sec">
-    <div class="sig-specs">
-      <p>Édition 1 de <span class="sig-ph">[NOM DU JEU / DE L'ÉDITION]</span>, mon jeu Signature. 45 packs numérotés seulement. Chaque pack porte un numéro unique, qui devient le tien : ta place dans le Cercle Signature, réservée pour les éditions suivantes.</p>
-      <p class="sig-specs-title"><strong><u>CARACTÉRISTIQUES :</u></strong></p>
-      <ul>
-        <li><b>Édition :</b> Édition 1</li>
-        <li><b>Contenu du pack :</b> 2 jeux standards + 1 jeu gilded (tranches dorées)</li>
-        <li><b>Présentation :</b> cartouche spéciale numérotée « Édition 1 · N° XX/50 »</li>
-        <li><b>Tirage :</b> 50 packs numérotés, dont 45 mis en vente</li>
-        <li><b>Prix :</b> 50 € le pack · 100 € les 2 packs</li>
-        <li><b>Limite :</b> 2 packs maximum par client</li>
-        <li><b>Vente :</b> exclusivement sur jordanvictoria.fr, du <span class="sig-ph">[DATE DE DÉBUT]</span> au <span class="sig-ph">[DATE DE FIN]</span></li>
-        <li><b>Bonus acheteurs :</b> <span class="sig-ph">[BONUS — ex. : routine vidéo exclusive (en français) / carte certificat]</span></li>
-        <li><b>Papier :</b> <span class="sig-ph">[PAPIER]</span></li>
-        <li><b>Finition :</b> <span class="sig-ph">[FINITION]</span></li>
-        <li><b>Autres :</b> <span class="sig-ph">[AUTRES CARACTÉRISTIQUES : format, impression, etc.]</span></li>
-        <li><b>Création :</b> Jordan Victoria, magicien professionnel depuis 25 ans</li>
-      </ul>
+  <!-- 8. BLOC D'ACHAT -->
+  <section class="sig-sec" id="sig-buy" style="padding-top:0">
+    <div class="sig-in">
+      <div class="sig-buy">
+        <p class="sig-ey">Édition 1 · Le Cercle Signature</p>
+        <h2 class="sig-h2"><span class="sig-ph">[NOM DU JEU / DE L'ÉDITION]</span></h2>
+        <p class="sig-price">50 € <small>le pack</small></p>
+        <p class="sig-meta">100 € les 2 packs · Maximum 2 packs par client</p>
+        <div class="sig-only"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="20" r="11"/><path d="M18 29l-4 11 6-3 4 5 0 0M30 29l4 11-6-3-4 5"/><path d="M24 14l2 4 4 .5-3 3 .8 4-3.8-2-3.8 2 .8-4-3-3 4-.5z"/></svg><div><b>Exclusif jordanvictoria.fr</b><span class="sig-only-t"><span class="sig-ph">[BONUS]</span></span></div></div>
+        <!-- COMPTEUR : change seulement le premier nombre (45) à la main -->
+        <div class="sig-count"><span>Places restantes</span><strong>45 <small>/ 45</small></strong></div>
+        <!-- BOUTON : remplace #LIEN-ACHAT par le lien d'achat -->
+        <a class="sig-btn sig-btn-full" href="#LIEN-ACHAT">Je réserve ma place</a>
+        <!-- LISTE D'ATTENTE : remplace #LIEN-LISTE-ATTENTE par le lien du formulaire -->
+        <a class="sig-link" href="#LIEN-LISTE-ATTENTE">Plus de place ? Rejoins la liste d'attente →</a>
+        <ul class="sig-trust">
+          <li>En vente du <span class="sig-ph">[DATE DE DÉBUT]</span> au <span class="sig-ph">[DATE DE FIN]</span>, uniquement sur jordanvictoria.fr.</li><li>Droit de rétractation légal de 14 jours : voir nos conditions générales de vente.</li>
+          <li>Une question avant de commander ? <a href="#LIEN-CONTACT">Écris-moi</a>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CARACTÉRISTIQUES -->
+  <section class="sig-sec" style="padding-top:0">
+    <div class="sig-in">
+      <div class="sig-specs">
+        <p class="sig-ey">Fiche technique</p>
+        <p>Édition 1 de <span class="sig-ph">[NOM DU JEU / DE L'ÉDITION]</span>, mon jeu Signature. 45 packs numérotés seulement. Chaque pack porte un numéro unique, qui devient le tien : ta place dans le Cercle Signature, réservée pour les éditions suivantes.</p>
+        <p class="sig-specs-title"><strong><u>CARACTÉRISTIQUES :</u></strong></p>
+        <ul>
+        <li><b>Édition</b><span>Édition 1</span></li>
+        <li><b>Contenu du pack</b><span>2 jeux standards + 1 jeu gilded (tranches dorées)</span></li>
+        <li><b>Présentation</b><span>cartouche spéciale numérotée « Édition 1 · N° XX/50 »</span></li>
+        <li><b>Tirage</b><span>50 packs numérotés, dont 45 mis en vente</span></li>
+        <li><b>Prix</b><span>50 € le pack · 100 € les 2 packs</span></li>
+        <li><b>Limite</b><span>2 packs maximum par client</span></li>
+        <li><b>Vente</b><span>exclusivement sur jordanvictoria.fr, du <span class="sig-ph">[DATE DE DÉBUT]</span> au <span class="sig-ph">[DATE DE FIN]</span></span></li>
+        <li><b>Bonus acheteurs</b><span><span class="sig-ph">[BONUS — ex. : routine vidéo exclusive (en français) / carte certificat]</span></span></li>
+        <li><b>Papier</b><span><span class="sig-ph">[PAPIER]</span></span></li>
+        <li><b>Finition</b><span><span class="sig-ph">[FINITION]</span></span></li>
+        <li><b>Autres</b><span><span class="sig-ph">[AUTRES CARACTÉRISTIQUES : format, impression, etc.]</span></span></li>
+        <li><b>Création</b><span>Jordan Victoria, magicien professionnel depuis 25 ans</span></li>
+        </ul>
+      </div>
     </div>
   </section>
   <p class="sig-sign">Jordan Victoria · Magicien</p>
-</div>
 </div>
 <!-- ============ FIN DU BLOC À COLLER DANS ODOO ============ -->
 
