@@ -1,0 +1,63 @@
+DESCRIPTIONS PRODUIT ODOO — ÉDITION 1 · LE CERCLE SIGNATURE
+(Texte brut. Dans Odoo, mets le titre « CARACTÉRISTIQUES : » en gras et souligné.
+Remplace tout ce qui est entre [CROCHETS].)
+
+==================================================
+FRANÇAIS
+==================================================
+
+Édition 1 de [NOM DU JEU / DE L'ÉDITION], mon jeu Signature. 45 packs numérotés seulement. Chaque pack porte un numéro unique, qui devient le tien : ta place dans le Cercle Signature, réservée pour les éditions suivantes. Un numéro. Une place.
+
+CARACTÉRISTIQUES :
+- Édition : Édition 1
+- Contenu du pack : 2 jeux standards + 1 jeu gilded (tranches dorées)
+- Présentation : cartouche spéciale numérotée « Édition 1 · N° XX/50 »
+- Tirage : 50 packs numérotés, dont 45 mis en vente
+- Prix : 50 € le pack · 100 € les 2 packs
+- Limite : 2 packs maximum par client
+- Vente : exclusivement sur jordanvictoria.fr, du [DATE DE DÉBUT] au [DATE DE FIN]
+- Bonus acheteurs : [BONUS — ex. : routine vidéo exclusive (en français) / carte certificat]
+- Papier : [PAPIER]
+- Finition : [FINITION]
+- Autres : [AUTRES CARACTÉRISTIQUES]
+- Création : Jordan Victoria, magicien professionnel depuis 25 ans
+
+==================================================
+ENGLISH
+==================================================
+
+Edition 1 of [DECK / EDITION NAME], my Signature deck. Only 45 numbered packs. Each pack carries a unique number that becomes yours: your seat in the Signature Circle, reserved for the next editions. One number. One seat.
+
+FEATURES:
+- Edition: Edition 1
+- Pack contents: 2 standard decks + 1 gilded deck (gold edges)
+- Presentation: special numbered cartouche "Edition 1 · No. XX/50"
+- Print run: 50 numbered packs, 45 of them for sale
+- Price: €50 per pack · €100 for 2 packs
+- Limit: 2 packs maximum per customer
+- Sale: exclusively on jordanvictoria.fr, from [START DATE] to [END DATE]
+- Buyer's bonus: [BONUS — e.g. exclusive video routine (in English) / certificate card]
+- Card stock: [CARD STOCK]
+- Finish: [FINISH]
+- Other: [OTHER SPECS]
+- Created by: Jordan Victoria, professional magician for 25 years
+
+==================================================
+ESPAÑOL
+==================================================
+
+Edición 1 de [NOMBRE DE LA BARAJA / EDICIÓN], mi baraja Signature. Solo 45 packs numerados. Cada pack lleva un número único que pasa a ser el tuyo: tu lugar en el Círculo Signature, reservado para las siguientes ediciones. Un número. Un lugar.
+
+CARACTERÍSTICAS:
+- Edición: Edición 1
+- Contenido del pack: 2 barajas estándar + 1 baraja gilded (cantos dorados)
+- Presentación: cartela especial numerada «Edición 1 · N.º XX/50»
+- Tirada: 50 packs numerados, 45 de ellos a la venta
+- Precio: 50 € el pack · 100 € los 2 packs
+- Límite: 2 packs como máximo por cliente
+- Venta: en exclusiva en jordanvictoria.fr, del [FECHA DE INICIO] al [FECHA DE FIN]
+- Bonus para compradores: [BONUS — ej.: rutina en vídeo exclusiva (en inglés) / carta certificado]
+- Papel: [PAPEL]
+- Acabado: [ACABADO]
+- Otros: [OTRAS CARACTERÍSTICAS]
+- Creación: Jordan Victoria, mago profesional desde hace 25 años
