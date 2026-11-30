@@ -102,7 +102,7 @@ button:disabled { opacity: .4; cursor: default; }
 /* ---------- Images ---------- */
 /* Les images générées ont un bandeau texte en bas : on le masque en recadrant (10 %). */
 .pic {
-  position: relative; width: 100%; aspect-ratio: 1 / .9; overflow: hidden;
+  position: relative; width: 100%; aspect-ratio: 1 / .895; overflow: hidden;
   border-radius: 16px; background: var(--surface2);
 }
 .pic img { position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block; }
