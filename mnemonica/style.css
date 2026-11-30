@@ -100,9 +100,9 @@ button:disabled { opacity: .4; cursor: default; }
 }
 
 /* ---------- Images ---------- */
-/* Les images générées ont un bandeau texte en bas : on le masque en recadrant (12 %). */
+/* Les images générées ont un bandeau texte en bas : on le masque en recadrant (10 %). */
 .pic {
-  position: relative; width: 100%; aspect-ratio: 1 / .88; overflow: hidden;
+  position: relative; width: 100%; aspect-ratio: 1 / .9; overflow: hidden;
   border-radius: 16px; background: var(--surface2);
 }
 .pic img { position: absolute; top: 0; left: 0; width: 100%; height: auto; display: block; }
@@ -186,7 +186,7 @@ button:disabled { opacity: .4; cursor: default; }
 .bignum { font-size: 110px; font-weight: 800; color: var(--gold); line-height: 1; text-shadow: 0 8px 30px rgba(245, 196, 81, .25); }
 .hintwrap { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 100%; }
 .hintwrap .bignum { font-size: 44px; }
-.hintpic { width: min(100%, calc(30vh / .88)); margin: 0 auto; animation: pop .25s; }
+.hintpic { width: min(100%, calc(30vh / .9)); margin: 0 auto; animation: pop .25s; }
 .answer {
   height: 62px; margin: 16px auto 14px; width: 140px; border-radius: 16px; background: var(--surface);
   border: 2px solid var(--line); display: grid; place-items: center; font-size: 34px; font-weight: 800; letter-spacing: 2px;
@@ -218,7 +218,7 @@ button:disabled { opacity: .4; cursor: default; }
 .sheet h3 { text-align: center; font-size: 22px; margin-bottom: 12px; }
 .sheet h3.good { color: var(--good); }
 .sheet h3.bad { color: var(--gold); }
-.sheet .pic { max-width: calc(32vh / .88); margin: 0 auto; }
+.sheet .pic { max-width: calc(32vh / .9); margin: 0 auto; }
 .sheet .dhead { margin: 12px 0 8px; }
 .sheet .dnum { font-size: 44px; min-width: 54px; }
 .sheet .desc { font-size: 15px; color: var(--muted); }
@@ -243,7 +243,7 @@ button:disabled { opacity: .4; cursor: default; }
 .segs b { display: block; height: 100%; width: 0; background: #fff; }
 .story-head { display: flex; justify-content: space-between; align-items: center; margin: 10px auto 0; max-width: 560px; width: 100%; position: relative; z-index: 3; }
 .story-body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 14px; max-width: 520px; width: 100%; margin: 0 auto; }
-.story-body .pic { max-width: calc(46vh / .88); margin: 0 auto; }
+.story-body .pic { max-width: calc(46vh / .9); margin: 0 auto; }
 .story-title { display: flex; align-items: center; gap: 14px; justify-content: center; }
 .story-title .dnum { font-size: 64px; }
 .story-title .dname { font-size: 19px; }

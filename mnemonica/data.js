@@ -1,6 +1,6 @@
 // Ordre Mnemonica (Juan Tamariz) et associations visuelles.
 // c : valeur + enseigne (C = trèfle, H = cœur, S = pique, D = carreau ; J/Q/K = Valet/Dame/Roi)
-// Image attendue : images/NN.png (01.png à 52.png).
+// Image attendue : images/NN.jpg (01.jpg à 52.jpg), carrée, bandeau texte en bas (~10 %).
 // blur (facultatif) : zone floutée en mode « position → carte », en % de l'image entière :
 //   { x, y } = centre, { rx, ry } = rayons. Par défaut : centre de l'image.
 const MNEMONICA = [
@@ -27,22 +27,22 @@ const MNEMONICA = [
   { n: 21, c: '3S',  scene: 'Robot futuriste',      why: 'le 21e siècle',                   desc: "Un chiffre 3 noir devenu robot futuriste, antennes en forme de piques, dans une ville du futur." },
   { n: 22, c: '8S',  scene: 'Voiture de police',    why: '« 22, v’là les flics ! »',  desc: "Un chiffre 8 noir policier conduit une voiture dont le gyrophare est un pique." },
   { n: 23, c: '6H',  scene: 'Basket',               why: 'le maillot n° 23',                desc: "Un chiffre 6 rouge fait un dunk, en maillot n° 23 décoré de cœurs." },
-  { n: 24, c: '10C', scene: "Lingots d'or",         why: 'or 24 carats',                    desc: "Un chiffre 10 vert empile des lingots d'or gravés de trèfles." },
-  { n: 25, c: '5D',  scene: 'Sapin de Noël',        why: '25 décembre',                     desc: "Un chiffre 5 orange décore un sapin avec des boules en forme de losanges." },
-  { n: 26, c: 'KD',  scene: 'Alphabet',             why: '26 lettres',                      desc: "Le Roi de carreau jongle avec des cubes de l'alphabet peints de losanges." },
-  { n: 27, c: '2C',  scene: 'Rock star',            why: 'le « club des 27 »',              desc: "Un chiffre 2 vert déchaîné joue d'une guitare électrique en forme de trèfle." },
-  { n: 28, c: '3H',  scene: 'Astronaute sur la Lune', why: 'cycle lunaire de 28 jours',     desc: "Un chiffre 3 rouge astronaute plante sur la Lune un drapeau orné d'un cœur." },
-  { n: 29, c: '8D',  scene: 'Grenouille qui saute', why: '29 février, année bissextile',    desc: "Un chiffre 8 orange chevauche une grenouille géante en plein saut, tachetée de losanges." },
-  { n: 30, c: '5C',  scene: 'Pont du Gard',         why: 'le Gard (30)',                    desc: "Un chiffre 5 vert marche en équilibre sur le Pont du Gard, des trèfles entre les pierres." },
-  { n: 31, c: 'KS',  scene: 'Halloween',            why: '31 octobre',                      desc: "Le Roi de pique sculpte une citrouille aux yeux et à la bouche en forme de piques." },
-  { n: 32, c: 'JD',  scene: 'Dentiste',             why: '32 dents',                        desc: "Le Valet de carreau, dentiste, brosse une mâchoire géante de 32 dents marquées de losanges." },
-  { n: 33, c: '8C',  scene: 'Platine vinyle',       why: 'le 33 tours',                     desc: "Un chiffre 8 vert DJ mixe sur une platine. L'étiquette du vinyle porte un trèfle." },
-  { n: 34, c: '10S', scene: 'Joutes de Sète',       why: "l'Hérault (34)",                  desc: "Un chiffre 10 noir charge à la lance sur une barque, protégé par un bouclier en pique." },
-  { n: 35, c: 'KH',  scene: 'Appareil photo',       why: 'pellicule 35 mm',                 desc: "Le Roi de cœur prend une photo avec un appareil argentique. Le flash a la forme d'un cœur." },
-  { n: 36, c: 'JC',  scene: '36 chandelles',        why: '« voir 36 chandelles »',          desc: "Le Valet de trèfle, sonné par un coup de poêle, voit tourner des chandelles décorées de trèfles." },
-  { n: 37, c: '7S',  scene: 'Thermomètre',          why: '37,2 °C de fièvre',               desc: "Un chiffre 7 noir malade au lit, thermomètre à 37,2 dans la bouche, couverture à piques." },
-  { n: 38, c: '10H', scene: 'Téléphérique',         why: "l'Isère (38)",                    desc: "Un chiffre 10 rouge, ravi, dans une cabine de téléphérique en forme de cœur au-dessus des Alpes." },
-  { n: 39, c: 'AD',  scene: 'Grand escalier',       why: '« Les 39 marches »',              desc: "L'As, aviateur en orange, gravit à bout de souffle un escalier en colimaçon aux marches marquées de losanges." },
+  { n: 24, c: '10C', scene: "Lingots d'or",         why: 'or 24 carats',                    desc: "Un chiffre 10 vert empile des lingots d'or gravés de trèfles.", blur: { x: 25, y: 33, rx: 31, ry: 36 } },
+  { n: 25, c: '5D',  scene: 'Sapin de Noël',        why: '25 décembre',                     desc: "Un chiffre 5 orange décore un sapin avec des boules en forme de losanges.", blur: { x: 33, y: 37, rx: 27, ry: 37 } },
+  { n: 26, c: 'KD',  scene: 'Alphabet',             why: '26 lettres',                      desc: "Le Roi de carreau jongle avec des cubes de l'alphabet peints de losanges.", blur: { x: 47, y: 45, rx: 32, ry: 46 } },
+  { n: 27, c: '2C',  scene: 'Rock star',            why: 'le « club des 27 »',              desc: "Un chiffre 2 vert déchaîné joue d'une guitare électrique en forme de trèfle.", blur: { x: 42, y: 36, rx: 32, ry: 40 } },
+  { n: 28, c: '3H',  scene: 'Astronaute sur la Lune', why: 'cycle lunaire de 28 jours',     desc: "Un chiffre 3 rouge astronaute plante sur la Lune un drapeau orné d'un cœur.", blur: { x: 33, y: 33, rx: 22, ry: 24 } },
+  { n: 29, c: '8D',  scene: 'Grenouille qui saute', why: '29 février, année bissextile',    desc: "Un chiffre 8 orange chevauche une grenouille géante en plein saut, tachetée de losanges.", blur: { x: 43, y: 22, rx: 18, ry: 22 } },
+  { n: 30, c: '5C',  scene: 'Pont du Gard',         why: 'le Gard (30)',                    desc: "Un chiffre 5 vert marche en équilibre sur le Pont du Gard, des trèfles entre les pierres.", blur: { x: 48, y: 22, rx: 27, ry: 26 } },
+  { n: 31, c: 'KS',  scene: 'Halloween',            why: '31 octobre',                      desc: "Le Roi de pique sculpte une citrouille aux yeux et à la bouche en forme de piques.", blur: { x: 25, y: 25, rx: 28, ry: 37 } },
+  { n: 32, c: 'JD',  scene: 'Dentiste',             why: '32 dents',                        desc: "Le Valet de carreau, dentiste, brosse une mâchoire géante de 32 dents marquées de losanges.", blur: { x: 45, y: 22, rx: 32, ry: 24 } },
+  { n: 33, c: '8C',  scene: 'Platine vinyle',       why: 'le 33 tours',                     desc: "Un chiffre 8 vert DJ mixe sur une platine. L'étiquette du vinyle porte un trèfle.", blur: { x: 50, y: 35, rx: 28, ry: 30 } },
+  { n: 34, c: '10S', scene: 'Joutes de Sète',       why: "l'Hérault (34)",                  desc: "Un chiffre 10 noir charge à la lance sur une barque, protégé par un bouclier en pique.", blur: { x: 50, y: 40, rx: 24, ry: 25 } },
+  { n: 35, c: 'KH',  scene: 'Appareil photo',       why: 'pellicule 35 mm',                 desc: "Le Roi de cœur prend une photo avec un appareil argentique. Le flash a la forme d'un cœur.", blur: { x: 33, y: 27, rx: 33, ry: 33 } },
+  { n: 36, c: 'JC',  scene: '36 chandelles',        why: '« voir 36 chandelles »',          desc: "Le Valet de trèfle, sonné par un coup de poêle, voit tourner des chandelles décorées de trèfles.", blur: { x: 50, y: 52, rx: 26, ry: 38 } },
+  { n: 37, c: '7S',  scene: 'Thermomètre',          why: '37,2 °C de fièvre',               desc: "Un chiffre 7 noir malade au lit, thermomètre à 37,2 dans la bouche, couverture à piques.", blur: { x: 40, y: 34, rx: 32, ry: 34 } },
+  { n: 38, c: '10H', scene: 'Téléphérique',         why: "l'Isère (38)",                    desc: "Un chiffre 10 rouge, ravi, dans une cabine de téléphérique en forme de cœur au-dessus des Alpes.", blur: { x: 50, y: 52, rx: 24, ry: 26 } },
+  { n: 39, c: 'AD',  scene: 'Grand escalier',       why: '« Les 39 marches »',              desc: "L'As, aviateur en orange, gravit à bout de souffle un escalier en colimaçon aux marches marquées de losanges.", blur: { x: 32, y: 32, rx: 29, ry: 44 } },
   { n: 40, c: '4S',  scene: 'Grotte au trésor',     why: 'Ali Baba et les 40 voleurs',      desc: "Un chiffre 4 noir découvre une grotte pleine de coffres débordant de pierres taillées en piques." },
   { n: 41, c: '7H',  scene: 'Château de Chambord',  why: 'le Loir-et-Cher (41)',            desc: "Un chiffre 7 rouge pose en touriste devant Chambord, des drapeaux à cœur sur les tours." },
   { n: 42, c: '4D',  scene: 'Marathon',             why: '42 km',                           desc: "Un chiffre 4 orange franchit la ligne d'un marathon, dossard « 42 km », médaille en losange." },

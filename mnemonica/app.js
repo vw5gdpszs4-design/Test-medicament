@@ -35,7 +35,7 @@ function pcard(c, size = 'lg') {
     <span class="corner br">${sv}<br>${sym(s)}</span></div>`;
 }
 
-const imgSrc = n => `images/${String(n).padStart(2, '0')}.png`;
+const imgSrc = n => `images/${String(n).padStart(2, '0')}.jpg`;
 window.picFail = img => { const p = img.closest('.pic'); if (p) p.classList.add('missing'); };
 
 function picHTML(x, { blur = false } = {}) {

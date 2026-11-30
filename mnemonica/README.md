@@ -9,8 +9,8 @@ Web app mobile (installable sur l'écran d'accueil, fonctionne hors-ligne).
 
 ## Ajouter les images
 
-Déposer les fichiers dans `images/` sous la forme `01.png` … `52.png`.
-Le bandeau texte en bas des images générées est masqué automatiquement (recadrage de 12 %).
+Déposer les fichiers dans `images/` sous la forme `01.jpg` … `52.jpg`.
+Le bandeau texte en bas des images générées est masqué automatiquement (recadrage de 10 %).
 Tant qu'une image manque, l'app affiche une carte de remplacement.
 
 Si le personnage n'est pas au centre d'une image, régler la zone floutée dans `data.js`
