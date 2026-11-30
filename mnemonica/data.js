@@ -4,13 +4,13 @@
 // blur (facultatif) : zone floutée en mode « position → carte », en % de l'image entière :
 //   { x, y } = centre, { rx, ry } = rayons. Par défaut : centre de l'image.
 const MNEMONICA = [
-  { n: 1,  c: '4C',  scene: 'Formule 1',            why: 'F1',                              desc: "Un chiffre 4 vert pilote une Formule 1 à pleine vitesse. Un énorme trèfle orne le capot." },
-  { n: 2,  c: '2H',  scene: 'Tandem',               why: '2 places',                        desc: "Un chiffre 2 rouge pédale à l'avant d'un tandem, des cœurs s'envolent derrière les roues." },
-  { n: 3,  c: '7D',  scene: 'Tricycle',             why: '3 roues',                         desc: "Un chiffre 7 orange, bien trop grand, roule sur un tricycle d'enfant aux roues décorées de losanges." },
-  { n: 4,  c: '3C',  scene: '4x4',                  why: '4x4',                             desc: "Un chiffre 3 vert conduit un 4x4 dans la boue. La roue de secours porte un grand trèfle." },
-  { n: 5,  c: '4H',  scene: 'Étoile de mer',        why: '5 branches',                      desc: "Un chiffre 4 rouge serre dans ses bras une étoile de mer géante à 5 branches couverte de cœurs." },
-  { n: 6,  c: '6D',  scene: 'Ruche',                why: 'alvéoles à 6 côtés',              desc: "Un chiffre 6 orange en apiculteur récolte du miel. Les abeilles ont des losanges sur le dos." },
-  { n: 7,  c: 'AS',  scene: 'Arc-en-ciel',          why: '7 couleurs',                      desc: "L'As, aviateur en noir, traverse un arc-en-ciel à bord d'un biplan décoré de piques." },
+  { n: 1,  c: '4C',  scene: 'Formule 1',            why: 'F1',                              desc: "Un chiffre 4 vert pilote une Formule 1 à pleine vitesse. Un énorme trèfle orne le capot.", blur: { x: 57, y: 22, rx: 22, ry: 29 } },
+  { n: 2,  c: '2H',  scene: 'Tandem',               why: '2 places',                        desc: "Un chiffre 2 rouge pédale à l'avant d'un tandem, des cœurs s'envolent derrière les roues.", blur: { x: 64, y: 30, rx: 24, ry: 35 } },
+  { n: 3,  c: '7D',  scene: 'Tricycle',             why: '3 roues',                         desc: "Un chiffre 7 orange, bien trop grand, roule sur un tricycle d'enfant aux roues décorées de losanges.", blur: { x: 54, y: 24, rx: 33, ry: 37 } },
+  { n: 4,  c: '3C',  scene: '4x4',                  why: '4x4',                             desc: "Un chiffre 3 vert conduit un 4x4 dans la boue. La roue de secours porte un grand trèfle.", blur: { x: 44, y: 22, rx: 22, ry: 29 } },
+  { n: 5,  c: '4H',  scene: 'Étoile de mer',        why: '5 branches',                      desc: "Un chiffre 4 rouge serre dans ses bras une étoile de mer géante à 5 branches couverte de cœurs.", blur: { x: 22, y: 37, rx: 24, ry: 46 } },
+  { n: 6,  c: '6D',  scene: 'Ruche',                why: 'alvéoles à 6 côtés',              desc: "Un chiffre 6 orange en apiculteur récolte du miel. Les abeilles ont des losanges sur le dos.", blur: { x: 28, y: 48, rx: 26, ry: 40 } },
+  { n: 7,  c: 'AS',  scene: 'Arc-en-ciel',          why: '7 couleurs',                      desc: "L'As, aviateur en noir, traverse un arc-en-ciel à bord d'un biplan décoré de piques.", blur: { x: 50, y: 26, rx: 28, ry: 30 } },
   { n: 8,  c: '5H',  scene: 'Pieuvre',              why: '8 tentacules',                    desc: "Un chiffre 5 rouge enlacé par une pieuvre géante dont les ventouses sont des cœurs.", blur: { x: 50, y: 52, rx: 20, ry: 30 } },
   { n: 9,  c: '9S',  scene: 'Cigogne',              why: '9 mois de grossesse',             desc: "Une cigogne livre un bébé chiffre 9 noir, emmailloté dans un lange à piques.", blur: { x: 73, y: 60, rx: 15, ry: 20 } },
   { n: 10, c: '2S',  scene: 'Bowling',              why: '10 quilles',                      desc: "Un chiffre 2 noir fait un strike et renverse 10 quilles décorées de piques.", blur: { x: 47, y: 25, rx: 20, ry: 26 } },
